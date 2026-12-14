@@ -1,0 +1,6 @@
+dist/apk-zzt/build/
+dist/apk-zzt/app/build/
+dist/apk-zzt/app/src/main/assets/
+dist/apk-zzt/.debug.keystore
+*.idsig
+__pycache__/
